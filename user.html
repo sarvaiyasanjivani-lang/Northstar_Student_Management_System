@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Management — Northstar School SMS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ns-layout">
+    <aside class="ns-sidebar">
+      <div>
+        <div class="ns-brand">
+          <div>
+            <div class="ns-brand-title">Northstar School</div>
+            <div class="ns-brand-motto">Learn · Grow · Excel</div>
+          </div>
+        </div>
+        <nav class="ns-nav">
+        <a href="dashboard.html" class="">Dashboard</a>
+        <a href="users.html" class="active">Users</a>
+        <a href="fees.html" class="">Fees</a>
+        <a href="homework.html" class="">Homework</a>
+        <a href="examination.html" class="">Examination</a>
+        <a href="reports.html" class="">Reports</a>
+        <a href="settings.html" class="">Settings</a>
+        </nav>
+      </div>
+      <div style="font-size:12px; opacity:0.75; padding:12px 8px;">Academic Year 2025-2026</div>
+    </aside>
+    <div class="ns-main">
+      <header class="ns-topbar">
+        <h1>User Management</h1>
+        <a href="login.html" class="ns-btn ns-btn-outline">Sign Out</a>
+      </header>
+      <main class="ns-content">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+          <p class="ns-kpi-label">Manage Northstar School students, teachers, accountants, and permissions.</p>
+          <a href="#add-user" class="ns-btn ns-btn-primary">+ Add New User</a>
+        </div>
+        <div class="ns-table-wrap">
+          <table class="ns-table">
+            <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Class / Subject</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Priya Patel</td><td>priya.patel@northstar.edu</td><td>Student</td><td>Class 10-A</td><td>Active</td></tr>
+              <tr><td>Neha Shah</td><td>neha.shah@northstar.edu</td><td>Teacher</td><td>Mathematics</td><td>Active</td></tr>
+              <tr><td>Rohan Kulkarni</td><td>rohan.kulkarni@northstar.edu</td><td>Accountant</td><td>Finance Office</td><td>Active</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+      <footer class="ns-footer">
+        <span>© 2026 Northstar School. All rights reserved.</span>
+        <span>Student Management System</span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
