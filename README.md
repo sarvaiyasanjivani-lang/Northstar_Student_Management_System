@@ -1,4 +1,4 @@
-# Northstar School – Student Management System
+# Northstar School – Student Management System(Website)
 
 A starter full-stack school management application using Python Flask, SQLite, HTML, CSS and JavaScript, with an Android Kotlin WebView wrapper.
 
@@ -19,8 +19,8 @@ python app.py
 5. Open `http://127.0.0.1:5000` in Chrome.
 
 **Demo login**
-- Email: `admin@northstar.edu`
-- Password: `Admin@123`
+- Email: `sarvaiyasanjivani@gmail.com`
+- Password: `s@njiv@ni20@`
 
 Change the demo password and `SECRET_KEY` before real deployment.
 
